@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAFE IDE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>STAFE Web IDE 🚀</h1>
+            <button id="runBtn">Run Code ▶</button>
+        </header>
+        <div class="editor-area">
+            <textarea id="codeInput" spellcheck="false">start
+# 1. การสร้างและใช้งาน Object
+set player = { name: "Hero", hp: 100, level: 1 }
+print "Player Name: " + player.name
+print "Starting HP: " + player.hp
+
+# 2. การคำนวณคณิตศาสตร์
+set damage = 15 * 2
+set player.hp = player.hp - damage
+print "Took damage! Current HP: " + player.hp
+
+# 3. การใช้งาน While Loop
+print "--- Leveling Up ---"
+while player.level < 5
+    print "Leveling... Current Level: " + player.level
+    set player.level = player.level + 1
+end
+
+print "Max Level Reached! Final Level: " + player.level
+
+end</textarea>
+        </div>
+        <div class="output-area">
+            <h3>Terminal Output:</h3>
+            <pre id="outputConsole"></pre>
+        </div>
+    </div>
+    
+    <script src="interpreter.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
